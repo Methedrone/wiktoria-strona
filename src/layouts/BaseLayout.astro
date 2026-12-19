@@ -1,0 +1,144 @@
+---
+import '@fontsource-variable/fraunces';
+import '@fontsource-variable/fraunces/wght-italic.css';
+import '@fontsource-variable/nunito-sans';
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+
+interface Props {
+  title: string;
+  description: string;
+  image?: string;
+  type?: 'website' | 'article';
+  noindex?: boolean;
+  publishedTime?: Date;
+  modifiedTime?: Date;
+  jsonLd?: Record<string, unknown>;
+}
+
+const {
+  title,
+  description,
+  image = '/og-image.png',
+  type = 'website',
+  noindex = false,
+  publishedTime,
+  modifiedTime,
+  jsonLd,
+} = Astro.props;
+
+const site = Astro.site ?? new URL('https://wiktoria.mahawir.pl');
+const rawPath = Astro.url.pathname;
+const pathname = rawPath.endsWith('/') ? rawPath : `${rawPath}/`;
+const canonicalURL = new URL(pathname, site).href;
+const imageURL = new URL(image, site).href;
+---
+
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalURL} />
+    {noindex && <meta name="robots" content="noindex, nofollow" />}
+    <meta name="theme-color" content="#f7f3ec" />
+    <meta name="author" content="mgr Wiktoria Waszkiewicz" />
+
+    <meta property="og:locale" content="pl_PL" />
+    <meta property="og:site_name" content="Wiktoria Waszkiewicz — psycholog dziecięcy" />
+    <meta property="og:type" content={type} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalURL} />
+    <meta property="og:image" content={imageURL} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="mgr Wiktoria Waszkiewicz — psycholog dziecięcy w Słubicach" />
+    {publishedTime && <meta property="article:published_time" content={publishedTime.toISOString()} />}
+    {modifiedTime && <meta property="article:modified_time" content={modifiedTime.toISOString()} />}
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={imageURL} />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <link rel="alternate" type="application/rss+xml" title="Blog — Wiktoria Waszkiewicz" href="/rss.xml" />
+    <link rel="llms" href="/llms.txt" />
+
+    <script is:inline>
+      document.documentElement.classList.add('js');
+    </script>
+    {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)}></script>}
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Przejdź do treści</a>
+    <Header />
+    <main id="main" tabindex="-1">
+      <slot />
+    </main>
+    <Footer />
+
+    <script is:inline>
+      (function () {
+        var header = document.querySelector('.site-header');
+        if (header) {
+          var onScroll = function () {
+            header.classList.toggle('is-stuck', window.scrollY > 12);
+          };
+          onScroll();
+          window.addEventListener('scroll', onScroll, { passive: true });
+        }
+
+        var toggle = document.querySelector('.nav-toggle');
+        var nav = document.getElementById('site-nav');
+        if (toggle && nav) {
+          var setOpen = function (open) {
+            toggle.setAttribute('aria-expanded', String(open));
+            nav.classList.toggle('is-open', open);
+          };
+          toggle.addEventListener('click', function () {
+            setOpen(toggle.getAttribute('aria-expanded') !== 'true');
+          });
+          nav.addEventListener('click', function (event) {
+            var target = event.target;
+            if (target && target.closest && target.closest('a')) setOpen(false);
+          });
+          document.addEventListener('keydown', function (event) {
+            if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+              setOpen(false);
+              toggle.focus();
+            }
+          });
+        }
+
+        var reveals = document.querySelectorAll('[data-reveal]');
+        var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (!('IntersectionObserver' in window) || reduce) {
+          reveals.forEach(function (el) {
+            el.classList.add('is-visible');
+          });
+        } else {
+          var observer = new IntersectionObserver(
+            function (entries) {
+              entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                  entry.target.classList.add('is-visible');
+                  observer.unobserve(entry.target);
+                }
+              });
+            },
+            { rootMargin: '0px 0px -8% 0px', threshold: 0.08 }
+          );
+          reveals.forEach(function (el) {
+            observer.observe(el);
+          });
+        }
+      })();
+    </script>
+  </body>
+</html>

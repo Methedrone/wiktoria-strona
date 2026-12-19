@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Wiktoria — panel treści</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <style>
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        background: #f7f3ec;
+        color: #3d4a43;
+        font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+      }
+      main {
+        max-width: 26rem;
+        padding: 2rem;
+        text-align: center;
+        font-size: 0.95rem;
+        line-height: 1.6;
+      }
+    </style>
+  </head>
+  <body>
+    <main id="fallback">
+      <h1 style="font-size: 1.2rem; margin: 0 0 0.5rem">Panel treści</h1>
+      <p>Ładowanie panelu… Jeśli ten komunikat zostaje dłużej niż kilka sekund, odśwież stronę.</p>
+    </main>
+
+    <!-- Sveltia CMS — logowanie przez GitHub (przycisk „Sign In with Token” + osobisty token GitHub) -->
+    <script src="https://unpkg.com/@sveltia/cms@5.12.0/dist/sveltia-cms.js"></script>
+    <script>
+      // Sveltia inicjalizuje się sama na podstawie /admin/config.yml
+      document.getElementById('fallback')?.remove();
+    </script>
+    <noscript>
+      <p>Panel wymaga włączonego JavaScriptu.</p>
+    </noscript>
+  </body>
+</html>

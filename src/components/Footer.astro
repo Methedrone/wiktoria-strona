@@ -1,0 +1,55 @@
+---
+import strona from '../content/strona.json';
+const { kontakt } = strona;
+---
+
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+    <div class="site-footer__brand">
+      <a class="brand" href="/" aria-label="Wiktoria Waszkiewicz — strona główna">
+        <span class="brand__mark" aria-hidden="true">W</span>
+        <span class="brand__text">
+          <span class="brand__name">Wiktoria Waszkiewicz</span>
+          <span class="brand__role">psycholog dziecięcy</span>
+        </span>
+      </a>
+      <p class="site-footer__tagline">
+        Psycholog dziecięcy w Słubicach. Konsultacje dla dzieci, młodzieży i rodziców — w gabinecie
+        GABLENKA i w Poradni Psychologiczno-Pedagogicznej.
+      </p>
+    </div>
+
+    <div>
+      <h2>Strona</h2>
+      <ul>
+        <li><a href="/#o-mnie">O mnie</a></li>
+        <li><a href="/#kiedy">Wsparcie</a></li>
+        <li><a href="/#przebieg">Jak wygląda spotkanie</a></li>
+        <li><a href="/#faq">Częste pytania</a></li>
+        <li><a href="/blog/">Blog</a></li>
+      </ul>
+    </div>
+
+    <div class="site-footer__contact">
+      <h2>Kontakt</h2>
+      <p>
+        Gabinet GABLENKA<br />
+        Plac Bohaterów 15, 69-100 Słubice<br />
+        <a href={`tel:+48${kontakt.phone.replace(/\s/g, '')}`}>{kontakt.phone}</a>
+      </p>
+      <p>
+        Poradnia Psychologiczno-Pedagogiczna<br />
+        ul. Sienkiewicza 28, 69-100 Słubice<br />
+        <a href={`tel:+48${kontakt.poradniaPhone.replace(/\s/g, '')}`}>{kontakt.poradniaPhone}</a>
+      </p>
+    </div>
+  </div>
+
+  <div class="container site-footer__bottom">
+    <p>
+      © 2026 mgr Wiktoria Waszkiewicz. Treści mają charakter informacyjny i nie zastępują konsultacji
+      psychologicznej.
+    </p>
+    <p><a href="/polityka-prywatnosci/">Polityka prywatności</a></p>
+  </div>
+</footer>

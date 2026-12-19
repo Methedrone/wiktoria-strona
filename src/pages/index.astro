@@ -1,0 +1,260 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PostList from '../components/PostList.astro';
+import strona from '../content/strona.json';
+import { getPublishedPosts } from '../lib/posts';
+import { homeJsonLd } from '../lib/schema';
+
+const { hero, kiedy, oMnie, przebieg, miejsca, faq, kontakt, seo } = strona;
+const latestPosts = (await getPublishedPosts()).slice(0, 3);
+const telHref = `tel:+48${kontakt.phone.replace(/\s/g, '')}`;
+---
+
+<BaseLayout title={seo.title} description={seo.description} jsonLd={homeJsonLd()}>
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero__grid">
+      <div class="hero__copy">
+        <p class="hero__eyebrow">{hero.eyebrow}</p>
+        <h1 class="hero__title" id="hero-title">
+          {hero.title} <span class="hero__accent">{hero.titleAccent}</span>
+        </h1>
+        <p class="hero__lead">{hero.lead}</p>
+        <p class="hero__secondary">{hero.secondary}</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href={hero.primaryCta.href} target="_blank" rel="noopener">
+            {hero.primaryCta.label}
+          </a>
+          <a class="btn btn--ghost" href={hero.secondaryCta.href}>{hero.secondaryCta.label}</a>
+        </div>
+        <p class="hero__phone">
+          Wolisz zadzwonić? <a href={telHref}>{kontakt.phone}</a>
+        </p>
+      </div>
+
+      <div class="hero__visual">
+        <figure class="portrait">
+          <div class="portrait__blob" aria-hidden="true"></div>
+          <div class="portrait__frame">
+            <img
+              src="/images/wiktoria-waszkiewicz-480.jpg"
+              srcset="/images/wiktoria-waszkiewicz-240.jpg 240w, /images/wiktoria-waszkiewicz-480.jpg 480w"
+              sizes="(max-width: 900px) 78vw, 376px"
+              width="480"
+              height="480"
+              alt="mgr Wiktoria Waszkiewicz — psycholog dziecięcy w Słubicach"
+              fetchpriority="high"
+              decoding="async"
+            />
+          </div>
+          <figcaption class="portrait__badge">Przyjmuję w Słubicach, Plac Bohaterów 15</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <div class="container">
+    <ul class="facts" data-reveal>
+      {
+        hero.facts.map((fact) => (
+          <li class="facts__item">
+            <span class="facts__label">{fact.label}</span>
+            <span class="facts__value">{fact.value}</span>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+
+  <section class="section section--paper" id="kiedy" aria-labelledby="kiedy-title">
+    <div class="container split">
+      <div class="section-head" data-reveal>
+        <h2 id="kiedy-title">{kiedy.title}</h2>
+        <p class="section-head__lead">{kiedy.lead}</p>
+      </div>
+      <div data-reveal style="--reveal-delay: 100ms">
+        <ul class="signals">
+          {kiedy.items.map((item) => <li>{item}</li>)}
+        </ul>
+        <p class="signals__closing">{kiedy.closing}</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="o-mnie" aria-labelledby="o-mnie-title">
+    <div class="container">
+      <div class="about__grid">
+        <div data-reveal>
+          <h2 id="o-mnie-title">{oMnie.title}</h2>
+          <p class="about__lead">{oMnie.lead}</p>
+          <p class="about__edu">{oMnie.education}</p>
+        </div>
+        <div class="about__copy" data-reveal style="--reveal-delay: 100ms">
+          {oMnie.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
+        </div>
+      </div>
+
+      <h3 class="about__subtitle" data-reveal>{oMnie.experienceTitle}</h3>
+      <ol class="timeline">
+        {
+          oMnie.experience.map((item, index) => (
+            <li class="timeline__item" data-reveal style={`--reveal-delay: ${Math.min(index * 50, 150)}ms`}>
+              <p class="timeline__period">{item.period}</p>
+              <div>
+                <h4 class="timeline__role">{item.role}</h4>
+                <p class="timeline__place">{item.place}</p>
+                <p class="timeline__desc">{item.description}</p>
+              </div>
+            </li>
+          ))
+        }
+      </ol>
+    </div>
+  </section>
+
+  <section class="section section--wash" id="przebieg" aria-labelledby="przebieg-title">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <h2 id="przebieg-title">{przebieg.title}</h2>
+        <p class="section-head__lead">{przebieg.lead}</p>
+      </div>
+      <ol class="steps">
+        {
+          przebieg.steps.map((step, index) => (
+            <li class="step" data-reveal style={`--reveal-delay: ${Math.min(index * 70, 210)}ms`}>
+              <span class="step__num" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
+              <div>
+                <h3>{step.title}</h3>
+                <p>{step.text}</p>
+              </div>
+            </li>
+          ))
+        }
+      </ol>
+    </div>
+  </section>
+
+  <section class="section section--paper" id="miejsca" aria-labelledby="miejsca-title">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <h2 id="miejsca-title">{miejsca.title}</h2>
+        <p class="section-head__lead">{miejsca.lead}</p>
+      </div>
+      <ul class="places">
+        {
+          miejsca.places.map((place) => (
+            <li class="place" data-reveal>
+              <div>
+                <div class="place__head">
+                  <h3 class="place__name">{place.name}</h3>
+                  <span class="place__kind">{place.kind}</span>
+                </div>
+                <p class="place__desc">{place.description}</p>
+                <dl class="place__meta">
+                  {place.address && (
+                    <div>
+                      <dt>Adres</dt>
+                      <dd>{place.address}</dd>
+                    </div>
+                  )}
+                  {place.phone && (
+                    <div>
+                      <dt>Telefon</dt>
+                      <dd>
+                        <a href={`tel:+48${place.phone.replace(/\s/g, '')}`}>{place.phone}</a>
+                      </dd>
+                    </div>
+                  )}
+                  {place.price && (
+                    <div>
+                      <dt>Koszt</dt>
+                      <dd>{place.price}</dd>
+                    </div>
+                  )}
+                </dl>
+              </div>
+              {place.ctaHref && (
+                <div class="place__aside">
+                  <a class="btn btn--primary" href={place.ctaHref} target="_blank" rel="noopener">
+                    {place.ctaLabel}
+                  </a>
+                </div>
+              )}
+            </li>
+          ))
+        }
+      </ul>
+      <p class="places__note">{miejsca.pricingNote}</p>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <h2 id="faq-title">{faq.title}</h2>
+      </div>
+      <div class="faq" data-reveal>
+        {
+          faq.items.map((item) => (
+            <details class="faq__item">
+              <summary>
+                {item.question}
+                <span class="faq__icon" aria-hidden="true" />
+              </summary>
+              <div class="faq__answer">
+                <p>{item.answer}</p>
+              </div>
+            </details>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--paper" id="blog" aria-labelledby="blog-title">
+    <div class="container">
+      <div class="section-head section-head--row" data-reveal>
+        <div>
+          <h2 id="blog-title">Teksty dla rodziców</h2>
+          <p class="section-head__lead">Krótko i konkretnie o tym, o co rodzice pytają najczęściej.</p>
+        </div>
+        <a class="link-arrow" href="/blog/">Wszystkie wpisy</a>
+      </div>
+      <PostList posts={latestPosts} />
+    </div>
+  </section>
+
+  <section class="cta" id="kontakt" aria-labelledby="kontakt-title">
+    <div class="container">
+      <div class="cta__panel" data-reveal>
+        <div>
+          <h2 id="kontakt-title">{kontakt.title}</h2>
+          <p class="cta__lead">{kontakt.lead}</p>
+          <div class="cta__actions">
+            <a class="btn btn--light btn--lg" href={kontakt.bookingHref} target="_blank" rel="noopener">
+              {kontakt.bookingLabel}
+            </a>
+            <a class="btn btn--ghost-light btn--lg" href={telHref}>{kontakt.phone}</a>
+          </div>
+          <p class="cta__note">{kontakt.note}</p>
+        </div>
+        <dl class="cta__info">
+          <div>
+            <dt>{kontakt.addressLabel}</dt>
+            <dd>{kontakt.address}</dd>
+          </div>
+          <div>
+            <dt>{kontakt.poradniaLabel}</dt>
+            <dd>
+              {kontakt.poradnia}
+              <br /><a href={`tel:+48${kontakt.poradniaPhone.replace(/\s/g, '')}`}>{kontakt.poradniaPhone}</a>
+            </dd>
+          </div>
+          <div>
+            <dt>Okolice</dt>
+            <dd>{kontakt.areaNote}</dd>
+          </div>
+        </dl>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

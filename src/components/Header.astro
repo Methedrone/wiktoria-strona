@@ -1,0 +1,32 @@
+---
+const pathname = Astro.url.pathname;
+const onBlog = pathname.startsWith('/blog');
+---
+
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="brand" href="/" aria-label="Wiktoria Waszkiewicz — strona główna">
+      <span class="brand__mark" aria-hidden="true">W</span>
+      <span class="brand__text">
+        <span class="brand__name">Wiktoria Waszkiewicz</span>
+        <span class="brand__role">psycholog dziecięcy</span>
+      </span>
+    </a>
+
+    <nav class="site-nav" id="site-nav" aria-label="Nawigacja główna">
+      <ul class="site-nav__list">
+        <li><a href="/#o-mnie">O mnie</a></li>
+        <li><a href="/#kiedy">Wsparcie</a></li>
+        <li><a href="/#przebieg">Przebieg</a></li>
+        <li><a href="/#faq">Pytania</a></li>
+        <li><a href="/blog/" aria-current={onBlog ? 'page' : undefined}>Blog</a></li>
+      </ul>
+      <a class="btn btn--primary btn--sm" href="/#kontakt">Umów konsultację</a>
+    </nav>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="nav-toggle__bars" aria-hidden="true"></span>
+      <span>Menu</span>
+    </button>
+  </div>
+</header>

@@ -1,0 +1,216 @@
+{
+  "seo": {
+    "title": "Psycholog dziecięcy Słubice — mgr Wiktoria Waszkiewicz",
+    "description": "Psycholog dziecięcy w Słubicach. Konsultacje dla dzieci, młodzieży i rodziców, diagnoza psychologiczna, wsparcie w trudnych emocjach. Gabinet GABLENKA, Plac Bohaterów 15."
+  },
+  "hero": {
+    "eyebrow": "mgr Wiktoria Waszkiewicz · psycholog",
+    "title": "Psycholog dziecięcy",
+    "titleAccent": "w Słubicach",
+    "lead": "Jestem Wiktoria. Pomagam dzieciom i młodzieży, które przeżywają trudne emocje, oraz rodzicom, którzy szukają zrozumienia i konkretnego planu. Bez oceniania i bez pośpiechu.",
+    "secondary": "Konsultacje w gabinecie GABLENKA w centrum Słubic, diagnoza psychologiczna w Poradni Psychologiczno-Pedagogicznej.",
+    "primaryCta": {
+      "label": "Umów konsultację",
+      "href": "https://logopedic.pro/book/gabinet-terapii-pedagogicznej-gablenka-katarzyna-hyzy"
+    },
+    "secondaryCta": {
+      "label": "Zobacz, jak pracuję",
+      "href": "#przebieg"
+    },
+    "facts": [
+      {
+        "label": "Wykształcenie",
+        "value": "mgr psychologii, Uniwersytet Wrocławski"
+      },
+      {
+        "label": "Praca z dziećmi",
+        "value": "od 3. roku życia, także w spektrum autyzmu"
+      },
+      {
+        "label": "Gabinet",
+        "value": "GABLENKA — Plac Bohaterów 15, Słubice"
+      }
+    ]
+  },
+  "kiedy": {
+    "title": "Kiedy warto porozmawiać z psychologiem",
+    "lead": "Nie musisz mieć diagnozy ani pewności, że „coś jest nie tak”. Wystarczy, że od jakiegoś czasu coś Cię niepokoi.",
+    "items": [
+      "Dziecko często płacze, krzyczy albo reaguje wybuchem, którego nie da się uspokoić.",
+      "Boi się przedszkola, szkoły, ciemności albo obcych osób. Lęk wraca każdego dnia i zabiera mu siły.",
+      "Wycofało się z kontaktów z rówieśnikami albo z tego, co wcześniej lubiło.",
+      "Smutek, drażliwość lub napięcie trwa dłużej niż kilka tygodni, zwłaszcza po zmianie: przeprowadzce, rozstaniu rodziców, narodzinach rodzeństwa.",
+      "Nauczyciel lub wychowawca zwraca uwagę na koncentrację, relacje z grupą albo zachowanie.",
+      "Podejrzewasz ADHD albo spektrum autyzmu i nie wiesz, jak sprawdzić, czy to trafny trop.",
+      "Trudności w nauce, czytaniu lub pisaniu wpływają na to, jak dziecko czuje się w szkole.",
+      "Jesteś zmęczona lub zmęczony i czujesz, że w relacji z dzieckiem brakuje Ci wsparcia."
+    ],
+    "closing": "Każdy z tych punktów może być zwykłą fazą rozwojową. Pierwsza konsultacja jest po to, żeby to sprawdzić, a nie żeby od razu szukać problemu."
+  },
+  "oMnie": {
+    "title": "O mnie",
+    "lead": "mgr psychologii, psycholog dzieci i młodzieży",
+    "paragraphs": [
+      "Nazywam się Wiktoria Waszkiewicz. Jestem psychologiem i pracuję z dziećmi, młodzieżą oraz ich rodzicami. Ukończyłam studia magisterskie na kierunku psychologia na Uniwersytecie Wrocławskim.",
+      "Na co dzień pracuję w Poradni Psychologiczno-Pedagogicznej w Słubicach, w Przedszkolu Samorządowym nr 4 „Krasnal Hałabała” oraz w gabinecie GABLENKA. Prowadzę diagnozy psychologiczne, konsultacje dla rodziców i zajęcia z dziećmi, w tym z dziećmi w spektrum autyzmu i z niepełnosprawnością intelektualną.",
+      "W pracy stawiam na spokój i jasny plan. Zamiast ogólników rodzic dostaje ode mnie odpowiedź, co obserwuję, co można zrobić w domu i gdzie szukać dalszej pomocy, jeśli będzie potrzebna."
+    ],
+    "education": "magister psychologii — Uniwersytet Wrocławski, 2021–2026",
+    "experienceTitle": "Doświadczenie",
+    "experience": [
+      {
+        "period": "od 11.2026",
+        "role": "Psycholog",
+        "place": "Gabinet GABLENKA, Słubice",
+        "description": "Konsultacje psychologiczne dla dzieci, młodzieży i rodziców. Zajęcia psychologiczne z dziećmi z niepełnosprawnością intelektualną i w spektrum autyzmu (ASD). Poradnictwo i zajęcia wychowawcze dla rodziców."
+      },
+      {
+        "period": "od 10.2026",
+        "role": "Psycholog",
+        "place": "Poradnia Psychologiczno-Pedagogiczna w Słubicach",
+        "description": "Diagnozy psychologiczne dzieci i młodzieży: wywiady, obserwacje i narzędzia diagnostyczne. Konsultacje dla uczniów i rodziców w zakresie trudności emocjonalnych, wychowawczych i edukacyjnych. Współpraca ze szkołami i przedszkolami, udział w zespołach orzekających, opinie i informacje."
+      },
+      {
+        "period": "od 10.2026",
+        "role": "Psycholog",
+        "place": "Przedszkole Samorządowe nr 4 „Krasnal Hałabała”",
+        "description": "Zajęcia psychologiczne z dziećmi w wieku 3–6 lat. Konsultacje i poradnictwo dla rodziców. Indywidualne interwencje kryzysowe w sytuacjach silnych emocji i zachowań agresywnych."
+      },
+      {
+        "period": "09.2026",
+        "role": "Praktyka",
+        "place": "Poradnia Psychologiczno-Pedagogiczna w Słubicach",
+        "description": "Obserwacja pracy psychologa i udział w spotkaniach diagnostycznych."
+      },
+      {
+        "period": "07.2026",
+        "role": "Praktyka",
+        "place": "Punkt Przedszkolny „Nasz Świat”, Wrocław",
+        "description": "Obserwacja i udział w zajęciach terapii SI, TUS i AAC. Praca z dziećmi w grupie i indywidualnie. Zapoznanie z metodami wspomagania rozwoju, w tym EEG Biofeedback."
+      },
+      {
+        "period": "2024–2026",
+        "role": "Poradnictwo psychologiczne",
+        "place": "Poradnia Psychologiczna przy Instytucie Psychologii Uniwersytetu Wrocławskiego",
+        "description": "Konsultacje dla osób potrzebujących wsparcia psychologicznego. Udział w cotygodniowych superwizjach i interwizjach."
+      },
+      {
+        "period": "2024–2025",
+        "role": "Wolontariat",
+        "place": "Akademia Przyszłości",
+        "description": "Regularne spotkania z dzieckiem, komunikacja z rodzicami i wychowawcami, dokumentowanie pracy."
+      }
+    ]
+  },
+  "przebieg": {
+    "title": "Jak wygląda spotkanie",
+    "lead": "Pierwsza konsultacja trwa około 50 minut. Nie musisz się do niej specjalnie przygotowywać.",
+    "steps": [
+      {
+        "title": "Rozmowa z rodzicem",
+        "text": "Zaczynamy od Twojego niepokoju. Pytam, co widzisz, od kiedy i w jakich sytuacjach. To Ty znasz dziecko najlepiej."
+      },
+      {
+        "title": "Poznanie dziecka",
+        "text": "W zależności od wieku: rozmowa, rysunek, zabawa albo obserwacja. Rodzic jest obecny lub czeka obok, tak jak ustalimy."
+      },
+      {
+        "title": "Wspólne wnioski",
+        "text": "Mówię, co widzę i co to może znaczyć. Jeśli potrzebna jest pełna diagnoza, wskazuję, gdzie można ją zrobić."
+      },
+      {
+        "title": "Plan na najbliższe tygodnie",
+        "text": "Rodzic dostaje 2–3 konkretne kroki do wypróbowania w domu i informację, kiedy warto wrócić."
+      }
+    ]
+  },
+  "miejsca": {
+    "title": "Gdzie pracuję",
+    "lead": "Przyjmuję w gabinecie GABLENKA w Słubicach, a diagnostykę i konsultacje prowadzę też w Poradni Psychologiczno-Pedagogicznej.",
+    "places": [
+      {
+        "name": "Gabinet GABLENKA",
+        "kind": "prywatnie",
+        "description": "Konsultacje dla dzieci, młodzieży i rodziców. Zajęcia psychologiczne dla dzieci z niepełnosprawnością intelektualną i w spektrum autyzmu (ASD).",
+        "address": "Plac Bohaterów 15, 69-100 Słubice",
+        "phone": "535 426 017",
+        "price": "Konsultacja psychologiczna — 190 zł",
+        "ctaLabel": "Zarezerwuj termin online",
+        "ctaHref": "https://logopedic.pro/book/gabinet-terapii-pedagogicznej-gablenka-katarzyna-hyzy"
+      },
+      {
+        "name": "Poradnia Psychologiczno-Pedagogiczna w Słubicach",
+        "kind": "placówka publiczna",
+        "description": "Diagnoza psychologiczna dzieci i młodzieży, konsultacje dla uczniów i rodziców, opinie i informacje, udział w zespołach orzekających.",
+        "address": "ul. Sienkiewicza 28, 69-100 Słubice",
+        "phone": "95 758 22 99",
+        "price": "diagnoza bezpłatna",
+        "ctaLabel": "",
+        "ctaHref": ""
+      },
+      {
+        "name": "Przedszkole Samorządowe nr 4 „Krasnal Hałabała”",
+        "kind": "w placówce",
+        "description": "Zajęcia psychologiczne z dziećmi w wieku 3–6 lat, konsultacje i poradnictwo dla rodziców, interwencje kryzysowe.",
+        "address": "Słubice",
+        "phone": "",
+        "price": "",
+        "ctaLabel": "",
+        "ctaHref": ""
+      }
+    ],
+    "pricingNote": "Cennik gabinetu GABLENKA: konsultacja psychologiczna 190 zł, diagnoza w Poradni jako placówce publicznej jest bezpłatna."
+  },
+  "faq": {
+    "title": "Częste pytania",
+    "items": [
+      {
+        "question": "Kiedy moje dziecko potrzebuje psychologa?",
+        "answer": "Wtedy, gdy coś niepokoi Ciebie: emocje, zachowanie, nauka albo relacje, i trwa to dłużej niż kilka tygodni. Nie potrzebujesz skierowania ani diagnozy, żeby przyjść na konsultację. Jeśli nie wiesz, czy to dobry moment, zadzwoń i krótko opisz sytuację."
+      },
+      {
+        "question": "Jak wygląda pierwsza wizyta?",
+        "answer": "Najpierw rozmawiam z rodzicem o tym, co niepokoi. Potem poznaję dziecko: rozmowa, rysunek, zabawa albo obserwacja, zależnie od wieku. Na koniec omawiamy wnioski i ustalamy konkretne kroki. Spotkanie trwa około 50 minut."
+      },
+      {
+        "question": "Czy rodzic jest obecny na spotkaniu?",
+        "answer": "To ustalamy indywidualnie. Przy młodszych dzieciach rodzic zwykle jest w gabinecie lub w poczekalni. Przy starszych dzieciach i młodzieży daję przestrzeń na rozmowę w cztery oczy, a potem spotykam się z rodzicem."
+      },
+      {
+        "question": "Czy psycholog dziecięcy to psychoterapeuta?",
+        "answer": "To dwa różne zawody. Psycholog ma dyplom ukończenia studiów psychologicznych. Psychoterapeuta ma dodatkowo kilkuletnie szkolenie w certyfikowanej szkole psychoterapii. Nie prowadzę psychoterapii dzieci. Prowadzę konsultacje i diagnostykę psychologiczną, a jeśli potrzebna jest psychoterapia, wskazuję, gdzie jej szukać."
+      },
+      {
+        "question": "Czy konsultacja to diagnoza?",
+        "answer": "Nie. Konsultacja to rozmowa i wspólne przyglądanie się sytuacji. Diagnoza psychologiczna jest dłuższym, zaplanowanym procesem z wywiadem, obserwacją i narzędziami diagnostycznymi. Prowadzę ją w Poradni Psychologiczno-Pedagogicznej w Słubicach."
+      },
+      {
+        "question": "Ile kosztuje spotkanie?",
+        "answer": "Konsultacja psychologiczna w gabinecie GABLENKA kosztuje 190 zł. W Poradni Psychologiczno-Pedagogicznej w Słubicach, jako placówce publicznej, diagnoza i konsultacje są bezpłatne."
+      },
+      {
+        "question": "Jak przygotować dziecko do pierwszej wizyty?",
+        "answer": "Powiedz spokojnie, że idziecie porozmawiać z panią, która pomaga dzieciom. Nie zapowiadaj „badań” ani „testów”. Możecie wziąć ulubioną maskotkę albo książeczkę. Dziecko nie musi się do niczego przygotowywać."
+      },
+      {
+        "question": "Czy przyjmuję dzieci z okolic Słubic?",
+        "answer": "Tak. Do gabinetu w centrum Słubic dojeżdżają rodzice z Górzycy, Rzepina, Cybinki, Ośna Lubuskiego, Kostrzyna nad Odrą i okolic. Konsultacje prowadzę po polsku."
+      }
+    ]
+  },
+  "kontakt": {
+    "title": "Umów konsultację",
+    "lead": "Zadzwoń albo zarezerwuj termin online. Jeśli nie wiesz, czy konsultacja jest potrzebna, opisz krótko, co Cię niepokoi — razem ustalimy następny krok.",
+    "phoneLabel": "Telefon do gabinetu GABLENKA",
+    "phone": "535 426 017",
+    "bookingLabel": "Zarezerwuj termin online",
+    "bookingHref": "https://logopedic.pro/book/gabinet-terapii-pedagogicznej-gablenka-katarzyna-hyzy",
+    "addressLabel": "Gabinet",
+    "address": "Gabinet GABLENKA, Plac Bohaterów 15, 69-100 Słubice",
+    "poradniaLabel": "Poradnia",
+    "poradnia": "Poradnia Psychologiczno-Pedagogiczna w Słubicach, ul. Sienkiewicza 28, 69-100 Słubice",
+    "poradniaPhone": "95 758 22 99",
+    "note": "W sytuacji nagłego zagrożenia życia lub zdrowia dzwoń pod 112. Całodobowy telefon zaufania dla dzieci i młodzieży: 116 111.",
+    "areaNote": "Do gabinetu w centrum Słubic wygodnie trafią też rodziny z Górzycy, Rzepina, Cybinki, Ośna Lubuskiego, Kostrzyna nad Odrą i okolic."
+  }
+}

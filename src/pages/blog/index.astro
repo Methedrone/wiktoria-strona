@@ -1,0 +1,36 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PostList from '../../components/PostList.astro';
+import { getPublishedPosts } from '../../lib/posts';
+import { blogIndexJsonLd } from '../../lib/schema';
+
+const posts = await getPublishedPosts();
+---
+
+<BaseLayout
+  title="Blog — psycholog dziecięcy Słubice | mgr Wiktoria Waszkiewicz"
+  description="Teksty dla rodziców o emocjach dzieci, lęku separacyjnym, pierwszej wizycie u psychologa i wspieraniu rozwoju. mgr Wiktoria Waszkiewicz, psycholog dziecięcy w Słubicach."
+  jsonLd={blogIndexJsonLd(posts)}
+>
+  <header class="post-header">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Okruszki">
+        <ol>
+          <li><a href="/">Strona główna</a></li>
+          <li aria-current="page">Blog</li>
+        </ol>
+      </nav>
+      <h1>Blog dla rodziców</h1>
+      <p class="post-header__desc">
+        Krótkie teksty o tym, co rodzice pytają najczęściej: emocjach dziecka, lęku separacyjnym,
+        pierwszej wizycie u psychologa i codziennych trudnościach.
+      </p>
+    </div>
+  </header>
+
+  <section class="section" style="padding-top: 0" aria-label="Lista wpisów">
+    <div class="container">
+      <PostList posts={posts} />
+    </div>
+  </section>
+</BaseLayout>
