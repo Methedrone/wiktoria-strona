@@ -1,10 +1,10 @@
 {
   "seo": {
     "title": "Psycholog dziecięcy Słubice — mgr Wiktoria Waszkiewicz",
-    "description": "Psycholog dziecięcy w Słubicach. Konsultacje dla dzieci, młodzieży i rodziców, diagnoza psychologiczna, wsparcie w trudnych emocjach. Gabinet GABLENKA, Plac Bohaterów 15."
+    "description": "Psycholog dziecięcy w Słubicach. Diagnoza psychologiczna, konsultacje dla dzieci, młodzieży i dorosłych. Gabinet GABLENKA, Plac Bohaterów 15."
   },
   "hero": {
-    "eyebrow": "mgr Wiktoria Waszkiewicz · psycholog",
+    "eyebrow": "mgr Wiktoria Waszkiewicz · psycholożka",
     "title": "Psycholog dziecięcy",
     "titleAccent": "w Słubicach",
     "lead": "Jestem Wiktoria. Pomagam dzieciom i młodzieży, które przeżywają trudne emocje, oraz rodzicom, którzy szukają zrozumienia i konkretnego planu. Bez oceniania i bez pośpiechu.",
@@ -24,7 +24,7 @@
       },
       {
         "label": "Praca z dziećmi",
-        "value": "od 3. roku życia, także w spektrum autyzmu"
+        "value": "od 3. roku życia, także ADHD i spektrum autyzmu"
       },
       {
         "label": "Gabinet",
@@ -49,54 +49,55 @@
   },
   "oMnie": {
     "title": "O mnie",
-    "lead": "mgr psychologii, psycholog dzieci i młodzieży",
+    "lead": "mgr psychologii, psycholożka dzieci, młodzieży i dorosłych",
     "paragraphs": [
-      "Nazywam się Wiktoria Waszkiewicz. Jestem psychologiem i pracuję z dziećmi, młodzieżą oraz ich rodzicami. Ukończyłam studia magisterskie na kierunku psychologia na Uniwersytecie Wrocławskim.",
-      "Na co dzień pracuję w Poradni Psychologiczno-Pedagogicznej w Słubicach, w Przedszkolu Samorządowym nr 4 „Krasnal Hałabała” oraz w gabinecie GABLENKA. Prowadzę diagnozy psychologiczne, konsultacje dla rodziców i zajęcia z dziećmi, w tym z dziećmi w spektrum autyzmu i z niepełnosprawnością intelektualną.",
+      "Nazywam się Wiktoria Waszkiewicz. Jestem psycholożką i pracuję z dziećmi, młodzieżą oraz ich rodzicami. Ukończyłam studia magisterskie na kierunku psychologia na Uniwersytecie Wrocławskim (2021–2026). Od października 2026 roku jestem też na studiach podyplomowych: przygotowanie pedagogiczne dla psychologów w Wyższej Szkole Kształcenia Zawodowego.",
+      "Na co dzień pracuję w Poradni Psychologiczno-Pedagogicznej w Słubicach, w Przedszkolu Samorządowym nr 4 „Krasnal Hałabała” oraz w gabinecie GABLENKA. Prowadzę diagnozy psychologiczne, konsultacje dla rodziców i zajęcia z dziećmi — w tym z dziećmi z ADHD, w spektrum autyzmu i z niepełnosprawnością intelektualną.",
+      "Przez dwa lata (2024–2026) prowadziłam konsultacje psychologiczne dla dorosłych w Poradni Psychologicznej przy Instytucie Psychologii Uniwersytetu Wrocławskiego, pod cotygodniową superwizją. Dziś również przyjmuję dorosłych.",
       "W pracy stawiam na spokój i jasny plan. Zamiast ogólników rodzic dostaje ode mnie odpowiedź, co obserwuję, co można zrobić w domu i gdzie szukać dalszej pomocy, jeśli będzie potrzebna."
     ],
-    "education": "magister psychologii — Uniwersytet Wrocławski, 2021–2026",
+    "education": "magister psychologii — Uniwersytet Wrocławski, 2021–2026 · studia podyplomowe: przygotowanie pedagogiczne dla psychologów — Wyższa Szkoła Kształcenia Zawodowego (w trakcie)",
     "experienceTitle": "Doświadczenie",
     "experience": [
       {
         "period": "od 11.2026",
         "role": "Psycholog",
         "place": "Gabinet GABLENKA, Słubice",
-        "description": "Konsultacje psychologiczne dla dzieci, młodzieży i rodziców. Zajęcia psychologiczne z dziećmi z niepełnosprawnością intelektualną i w spektrum autyzmu (ASD). Poradnictwo i zajęcia wychowawcze dla rodziców."
+        "description": "Konsultacje psychologiczne dla dzieci, młodzieży i rodziców. Wsparcie dzieci z ADHD, w spektrum autyzmu (ASD) i z niepełnosprawnością intelektualną. Zajęcia wspierające samoregulację emocji. Opinie psychologiczne na potrzeby szkół i poradni."
       },
       {
         "period": "od 10.2026",
-        "role": "Psycholog",
+        "role": "Psycholog dziecięcy · pełny etat",
         "place": "Poradnia Psychologiczno-Pedagogiczna w Słubicach",
-        "description": "Diagnozy psychologiczne dzieci i młodzieży: wywiady, obserwacje i narzędzia diagnostyczne. Konsultacje dla uczniów i rodziców w zakresie trudności emocjonalnych, wychowawczych i edukacyjnych. Współpraca ze szkołami i przedszkolami, udział w zespołach orzekających, opinie i informacje."
+        "description": "Diagnozy psychologiczne dzieci i młodzieży: wywiady, obserwacje i narzędzia diagnostyczne. Konsultacje i psychoedukacja dla uczniów i rodziców. Współpraca z pedagogami i logopedami, udział w zespołach orzekających, opinie i orzeczenia."
       },
       {
         "period": "od 10.2026",
-        "role": "Psycholog",
+        "role": "Psycholog dziecięcy · niepełny etat",
         "place": "Przedszkole Samorządowe nr 4 „Krasnal Hałabała”",
-        "description": "Zajęcia psychologiczne z dziećmi w wieku 3–6 lat. Konsultacje i poradnictwo dla rodziców. Indywidualne interwencje kryzysowe w sytuacjach silnych emocji i zachowań agresywnych."
+        "description": "Zajęcia psychologiczne z dziećmi w wieku 3–6 lat. Obserwacje psychologiczne w grupie. Konsultacje i poradnictwo dla rodziców. Indywidualne interwencje kryzysowe w sytuacjach silnych emocji i zachowań agresywnych."
       },
       {
         "period": "09.2026",
-        "role": "Praktyka",
+        "role": "Praktyka studencka",
         "place": "Poradnia Psychologiczno-Pedagogiczna w Słubicach",
-        "description": "Obserwacja pracy psychologa i udział w spotkaniach diagnostycznych."
+        "description": "Obserwacja diagnoz psychologicznych dzieci i młodzieży. Udział w konsultacjach dla rodziców i uczniów. Zapoznanie z procedurami orzeczniczymi."
       },
       {
-        "period": "07.2026",
-        "role": "Praktyka",
+        "period": "07–08.2026",
+        "role": "Praktyka studencka",
         "place": "Punkt Przedszkolny „Nasz Świat”, Wrocław",
-        "description": "Obserwacja i udział w zajęciach terapii SI, TUS i AAC. Praca z dziećmi w grupie i indywidualnie. Zapoznanie z metodami wspomagania rozwoju, w tym EEG Biofeedback."
+        "description": "Obserwacja i udział w zajęciach terapii SI, TUS i AAC. Praca z dziećmi w spektrum autyzmu w grupie i indywidualnie. Zapoznanie z metodami wspomagania rozwoju, w tym EEG Biofeedback."
       },
       {
-        "period": "2024–2026",
-        "role": "Poradnictwo psychologiczne",
-        "place": "Poradnia Psychologiczna przy Instytucie Psychologii Uniwersytetu Wrocławskiego",
-        "description": "Konsultacje dla osób potrzebujących wsparcia psychologicznego. Udział w cotygodniowych superwizjach i interwizjach."
+        "period": "12.2024–12.2026",
+        "role": "Wolontariat studencki — poradnictwo psychologiczne",
+        "place": "Poradnia Psychologiczna przy Instytucie Psychologii UWr, Wrocław",
+        "description": "Konsultacje psychologiczne dla dorosłych. Cotygodniowe superwizje i interwizje zespołowe."
       },
       {
-        "period": "2024–2025",
-        "role": "Wolontariat",
+        "period": "12.2024–12.2025",
+        "role": "Wolontariusz",
         "place": "Akademia Przyszłości",
         "description": "Regularne spotkania z dzieckiem, komunikacja z rodzicami i wychowawcami, dokumentowanie pracy."
       }
@@ -131,7 +132,7 @@
       {
         "name": "Gabinet GABLENKA",
         "kind": "prywatnie",
-        "description": "Konsultacje dla dzieci, młodzieży i rodziców. Zajęcia psychologiczne dla dzieci z niepełnosprawnością intelektualną i w spektrum autyzmu (ASD).",
+        "description": "Konsultacje dla dzieci, młodzieży i dorosłych. Zajęcia psychologiczne dla dzieci z ADHD, w spektrum autyzmu (ASD) i z niepełnosprawnością intelektualną.",
         "address": "Plac Bohaterów 15, 69-100 Słubice",
         "phone": "535 426 017",
         "price": "Konsultacja psychologiczna — 190 zł",
@@ -191,6 +192,10 @@
       {
         "question": "Jak przygotować dziecko do pierwszej wizyty?",
         "answer": "Powiedz spokojnie, że idziecie porozmawiać z panią, która pomaga dzieciom. Nie zapowiadaj „badań” ani „testów”. Możecie wziąć ulubioną maskotkę albo książeczkę. Dziecko nie musi się do niczego przygotowywać."
+      },
+      {
+        "question": "Czy prowadzę konsultacje dla dorosłych?",
+        "answer": "Tak. Konsultacje psychologiczne prowadzę także dla dorosłych. Przez dwa lata (2024–2026) pracowałam z dorosłymi w Poradni Psychologicznej przy Instytucie Psychologii Uniwersytetu Wrocławskiego, pod cotygodniową superwizją. Termin można umówić telefonem lub online."
       },
       {
         "question": "Czy przyjmuję dzieci z okolic Słubic?",

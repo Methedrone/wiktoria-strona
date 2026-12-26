@@ -65,9 +65,11 @@ function person() {
       'trudności emocjonalne',
       'lęk separacyjny',
       'spektrum autyzmu (ASD)',
+      'ADHD',
       'niepełnosprawność intelektualna',
       'interwencja kryzysowa',
       'wsparcie rodziców',
+      'konsultacje psychologiczne dla dorosłych',
     ],
     sameAs: [
       'https://www.linkedin.com/in/wiktoria-waszkiewicz-a0424a44b',
