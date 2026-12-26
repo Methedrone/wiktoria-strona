@@ -838,13 +838,17 @@ b {
 }
 
 .about__edu {
-  display: inline-block;
+  display: grid;
+  gap: 0.35rem;
+  max-width: 46ch;
   margin-top: 1.5rem;
-  padding: 0.55rem 0.95rem;
-  border-radius: 999px;
+  padding: 0.8rem 1rem;
+  border-radius: 1rem;
   background: var(--sage-wash);
+  list-style: none;
   font-size: 0.86rem;
   font-weight: 700;
+  line-height: 1.4;
   color: var(--sage-deep);
 }
 
@@ -898,10 +902,32 @@ b {
   color: var(--sage-deep);
 }
 
-.timeline__desc {
-  margin-top: 0.5rem;
-  max-width: 70ch;
-  font-size: 0.98rem;
+.timeline__points {
+  display: grid;
+  gap: 0.4rem;
+  margin-top: 0.55rem;
+  padding: 0;
+  list-style: none;
+  max-width: 72ch;
+  font-size: 0.96rem;
+  line-height: 1.55;
+}
+
+.timeline__points li {
+  position: relative;
+  padding-left: 1.05rem;
+}
+
+.timeline__points li::before {
+  content: '';
+  position: absolute;
+  left: 0.15rem;
+  top: 0.62em;
+  width: 0.32rem;
+  height: 0.32rem;
+  border-radius: 50%;
+  background: var(--sage);
+  opacity: 0.75;
 }
 
 @media (max-width: 700px) {

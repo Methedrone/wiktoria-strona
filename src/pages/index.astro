@@ -86,7 +86,9 @@ const telHref = `tel:+48${kontakt.phone.replace(/\s/g, '')}`;
         <div data-reveal>
           <h2 id="o-mnie-title">{oMnie.title}</h2>
           <p class="about__lead">{oMnie.lead}</p>
-          <p class="about__edu">{oMnie.education}</p>
+          <ul class="about__edu">
+            {oMnie.education.map((line) => <li>{line}</li>)}
+          </ul>
         </div>
         <div class="about__copy" data-reveal style="--reveal-delay: 100ms">
           {oMnie.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
@@ -102,7 +104,9 @@ const telHref = `tel:+48${kontakt.phone.replace(/\s/g, '')}`;
               <div>
                 <h4 class="timeline__role">{item.role}</h4>
                 <p class="timeline__place">{item.place}</p>
-                <p class="timeline__desc">{item.description}</p>
+                <ul class="timeline__points">
+                  {item.description.map((point) => <li>{point}</li>)}
+                </ul>
               </div>
             </li>
           ))

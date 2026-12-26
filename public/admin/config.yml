@@ -80,7 +80,7 @@ collections:
               - { name: title, label: "Nagłówek", widget: string }
               - { name: lead, label: "Podtytuł", widget: string }
               - { name: paragraphs, label: "Akapity", widget: list, field: { name: paragraph, label: "Akapit", widget: text } }
-              - { name: education, label: "Wykształcenie", widget: string }
+              - { name: education, label: "Wykształcenie (linie)", widget: list, field: { name: line, label: "Linia", widget: string } }
               - { name: experienceTitle, label: "Nagłówek doświadczenia", widget: string }
               - name: experience
                 label: "Doświadczenie"
@@ -89,7 +89,7 @@ collections:
                   - { name: period, label: "Okres", widget: string }
                   - { name: role, label: "Rola", widget: string }
                   - { name: place, label: "Miejsce", widget: string }
-                  - { name: description, label: "Opis", widget: text }
+                  - { name: description, label: "Opis (punkty)", widget: list, field: { name: point, label: "Punkt", widget: text } }
           - name: przebieg
             label: "Jak wygląda spotkanie"
             widget: object

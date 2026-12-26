@@ -51,55 +51,95 @@
     "title": "O mnie",
     "lead": "mgr psychologii, psycholożka dzieci, młodzieży i dorosłych",
     "paragraphs": [
-      "Nazywam się Wiktoria Waszkiewicz. Jestem psycholożką i pracuję z dziećmi, młodzieżą oraz ich rodzicami. Ukończyłam studia magisterskie na kierunku psychologia na Uniwersytecie Wrocławskim (2021–2026). Od października 2026 roku jestem też na studiach podyplomowych: przygotowanie pedagogiczne dla psychologów w Wyższej Szkole Kształcenia Zawodowego.",
-      "Na co dzień pracuję w Poradni Psychologiczno-Pedagogicznej w Słubicach, w Przedszkolu Samorządowym nr 4 „Krasnal Hałabała” oraz w gabinecie GABLENKA. Prowadzę diagnozy psychologiczne, konsultacje dla rodziców i zajęcia z dziećmi — w tym z dziećmi z ADHD, w spektrum autyzmu i z niepełnosprawnością intelektualną.",
-      "Przez dwa lata (2024–2026) prowadziłam konsultacje psychologiczne dla dorosłych w Poradni Psychologicznej przy Instytucie Psychologii Uniwersytetu Wrocławskiego, pod cotygodniową superwizją. Dziś również przyjmuję dorosłych.",
-      "W pracy stawiam na spokój i jasny plan. Zamiast ogólników rodzic dostaje ode mnie odpowiedź, co obserwuję, co można zrobić w domu i gdzie szukać dalszej pomocy, jeśli będzie potrzebna."
+      "Jestem psycholożką z prawdziwą pasją do pracy z dziećmi, nastolatkami i osobami dorosłymi. Łączę wysokie standardy merytoryczne i etyczne z ciepłym, empatycznym podejściem oraz umiejętnością budowania bezpiecznej, opartej na zaufaniu relacji.",
+      "Na co dzień zdobywam wszechstronne doświadczenie praktyczne równolegle w poradni psychologiczno-pedagogicznej, przedszkolu oraz gabinecie prywatnym. Prowadzę kompleksową diagnozę psychologiczną dzieci i młodzieży, udzielam wsparcia emocjonalno-rozwojowego (w tym dzieciom z ADHD, w spektrum autyzmu oraz z niepełnosprawnością intelektualną), sporządzam opinie oraz wspieram rodziców poprzez konsultacje i psychoedukację.",
+      "Przez dwa lata (2024–2026) w ramach wolontariatu prowadziłam konsultacje psychologiczne dla dorosłych w Poradni Psychologicznej przy Instytucie Psychologii Uniwersytetu Wrocławskiego — nieprzerwanie poddając swoją pracę cotygodniowej superwizji i interwizji zespołowej. Dziś widzę się w pracy z dorosłymi i przyjmuję ich na konsultacje.",
+      "Uwielbiam to, co robię, nieustannie się rozwijam, świetnie odnajduję się w interdyscyplinarnych zespołach i jestem otwarta na nowe wyzwania zawodowe, współpracę oraz projekty, w których mogę realnie pomagać ludziom na najwyższym poziomie."
     ],
-    "education": "magister psychologii — Uniwersytet Wrocławski, 2021–2026 · studia podyplomowe: przygotowanie pedagogiczne dla psychologów — Wyższa Szkoła Kształcenia Zawodowego (w trakcie)",
+    "education": [
+      "magister psychologii — Uniwersytet Wrocławski, 2021–2026",
+      "studia podyplomowe: przygotowanie pedagogiczne dla psychologów — Wyższa Szkoła Kształcenia Zawodowego (w trakcie)"
+    ],
     "experienceTitle": "Doświadczenie",
     "experience": [
       {
         "period": "od 11.2026",
         "role": "Psycholog",
         "place": "Gabinet GABLENKA, Słubice",
-        "description": "Konsultacje psychologiczne dla dzieci, młodzieży i rodziców. Wsparcie dzieci z ADHD, w spektrum autyzmu (ASD) i z niepełnosprawnością intelektualną. Zajęcia wspierające samoregulację emocji. Opinie psychologiczne na potrzeby szkół i poradni."
+        "description": [
+          "Prowadzenie indywidualnego wsparcia psychologicznego w gabinecie dla dzieci z trudnościami rozwojowymi i emocjonalnymi, w tym z ADHD, w spektrum autyzmu (ASD) oraz z niepełnosprawnością intelektualną.",
+          "Prowadzenie zajęć wyciszających i terapeutycznych, ukierunkowanych na rozwijanie umiejętności samoregulacji emocjonalnej, redukcję napięcia psychofizycznego oraz naukę konstruktywnego radzenia sobie ze stresem.",
+          "Sporządzanie rzetelnych opinii i zaświadczeń psychologicznych o funkcjonowaniu dzieci oraz dorosłych na potrzeby placówek oświatowych oraz instytucji zewnętrznych (m.in. szkół, poradni, ZUS).",
+          "Prowadzenie konsultacji indywidualnych, poradnictwa oraz zajęć wychowawczych dla rodziców, obejmujących psychoedukację na temat specyfiki rozwoju dziecka i wdrażanie praktycznych strategii wspierających w domu.",
+          "Opracowywanie i realizowanie indywidualnych planów pracy terapeutycznej, dostosowanych do profilu sensorycznego, możliwości poznawczych oraz aktualnych zasobów dziecka.",
+          "Kształtowanie poczucia własnej wartości, sprawczości oraz kompetencji społeczno-komunikacyjnych u dzieci w bezpiecznej i przewidywalnej relacji terapeutycznej.",
+          "Udzielanie rodzicom wskazówek dotyczących organizacji środowiska domowego oraz spójnego reagowania na zachowania trudne."
+        ]
       },
       {
         "period": "od 10.2026",
         "role": "Psycholog dziecięcy · pełny etat",
         "place": "Poradnia Psychologiczno-Pedagogiczna w Słubicach",
-        "description": "Diagnozy psychologiczne dzieci i młodzieży: wywiady, obserwacje i narzędzia diagnostyczne. Konsultacje i psychoedukacja dla uczniów i rodziców. Współpraca z pedagogami i logopedami, udział w zespołach orzekających, opinie i orzeczenia."
+        "description": [
+          "Prowadzenie kompleksowej diagnozy psychologicznej dzieci i młodzieży z wykorzystaniem wywiadów diagnostycznych, ukierunkowanej obserwacji oraz wystandaryzowanych testów i narzędzi diagnostycznych.",
+          "Prowadzenie konsultacji, poradnictwa psychologicznego oraz psychoedukacji dla uczniów i rodziców w zakresie trudności emocjonalnych, rozwojowych, wychowawczych i edukacyjnych.",
+          "Współpraca w interdyscyplinarnym zespole specjalistów poradni (pedagodzy, logopedzi) przy formułowaniu diagnoz funkcjonalnych i planowaniu adekwatnych form pomocy oraz dostosowań wymagań edukacyjnych.",
+          "Opracowywanie i wydawanie opinii psychologicznych, orzeczeń oraz informacji o funkcjonowaniu dziecka, a także aktywny udział w pracach zespołów orzekających."
+        ]
       },
       {
         "period": "od 10.2026",
         "role": "Psycholog dziecięcy · niepełny etat",
         "place": "Przedszkole Samorządowe nr 4 „Krasnal Hałabała”",
-        "description": "Zajęcia psychologiczne z dziećmi w wieku 3–6 lat. Obserwacje psychologiczne w grupie. Konsultacje i poradnictwo dla rodziców. Indywidualne interwencje kryzysowe w sytuacjach silnych emocji i zachowań agresywnych."
+        "description": [
+          "Prowadzenie zajęć psychologicznych dla dzieci w wieku 3–6 lat, ukierunkowanych na wspieranie rozwoju emocjonalno-społecznego, rozpoznawanie potrzeb oraz budowanie umiejętności regulacji emocji.",
+          "Prowadzenie indywidualnych interwencji kryzysowych z dziećmi w wieku 3–6 lat w sytuacjach silnego napięcia emocjonalnego i zachowań trudnych (w tym agresywnych), z naciskiem na zapewnienie poczucia bezpieczeństwa i modelowanie konstruktywnych strategii radzenia sobie.",
+          "Prowadzenie konsultacji i poradnictwa wychowawczego dla rodziców, obejmujących psychoedukację rozwojową oraz wspólne wypracowywanie praktycznych strategii wspierania dziecka w domu i przedszkolu.",
+          "Prowadzenie obserwacji psychologicznych dzieci w grupie przedszkolnej w celu wczesnego rozpoznawania trudności rozwojowych, emocjonalnych i społecznych oraz monitorowania funkcjonowania podopiecznych.",
+          "Opracowywanie i koordynowanie działań z zakresu pomocy psychologiczno-pedagogicznej oraz prowadzenie dokumentacji przebiegu udzielanego wsparcia."
+        ]
       },
       {
         "period": "09.2026",
         "role": "Praktyka studencka",
         "place": "Poradnia Psychologiczno-Pedagogiczna w Słubicach",
-        "description": "Obserwacja diagnoz psychologicznych dzieci i młodzieży. Udział w konsultacjach dla rodziców i uczniów. Zapoznanie z procedurami orzeczniczymi."
+        "description": [
+          "Obserwacja i asystowanie przy diagnozach psychologicznych dzieci i młodzieży (wywiady, obserwacja, dobór i interpretacja narzędzi diagnostycznych).",
+          "Udział w konsultacjach psychologicznych oraz poradnictwie dla rodziców i uczniów.",
+          "Zapoznanie się z procedurami orzeczniczymi, opiniowania oraz obiegiem dokumentacji w poradni psychologiczno-pedagogicznej.",
+          "Obserwacja pracy interdyscyplinarnego zespołu specjalistów oraz współpracy poradni z placówkami oświatowymi."
+        ]
       },
       {
         "period": "07–08.2026",
         "role": "Praktyka studencka",
         "place": "Punkt Przedszkolny „Nasz Świat”, Wrocław",
-        "description": "Obserwacja i udział w zajęciach terapii SI, TUS i AAC. Praca z dziećmi w spektrum autyzmu w grupie i indywidualnie. Zapoznanie z metodami wspomagania rozwoju, w tym EEG Biofeedback."
+        "description": [
+          "Obserwacja i aktywne uczestnictwo w zajęciach terapeutycznych dla dzieci w spektrum autyzmu (ASD) z zakresu integracji sensorycznej (SI), treningu umiejętności społecznych (TUS) oraz komunikacji alternatywnej i wspomagającej (AAC).",
+          "Praca z dziećmi w spektrum autyzmu w ramach zajęć wspierających rozwój, zarówno indywidualnych, jak i grupowych, ukierunkowanych na rozwijanie kompetencji społeczno-emocjonalnych, komunikacji oraz samodzielności.",
+          "Codzienne wspieranie dzieci w regulacji emocji i zachowań w sytuacjach przeciążenia sensorycznego oraz zmian w planie dnia, z wykorzystaniem przewidywalnej struktury i pomocy wizualnych.",
+          "Obserwacja i współtworzenie metod pracy dostosowanych do indywidualnego profilu sensorycznego, potrzeb komunikacyjnych oraz możliwości poznawczych dzieci w spektrum autyzmu."
+        ]
       },
       {
         "period": "12.2024–12.2026",
-        "role": "Wolontariat studencki — poradnictwo psychologiczne",
+        "role": "Student wolontariusz",
         "place": "Poradnia Psychologiczna przy Instytucie Psychologii UWr, Wrocław",
-        "description": "Konsultacje psychologiczne dla dorosłych. Cotygodniowe superwizje i interwizje zespołowe."
+        "description": [
+          "Dwuletnie doświadczenie (2024–2026) w prowadzeniu indywidualnych konsultacji i wsparcia psychologicznego dla osób dorosłych w ramach Poradni Psychologicznej przy Instytucie Psychologii UWr.",
+          "Stałe podnoszenie kompetencji klinicznych poprzez cotygodniowe superwizje i interwizje zespołowe, co ukształtowało we mnie wysokie standardy etyczne oraz uważność kliniczną.",
+          "Rozwinięty warsztat pracy z dorosłym klientem (wywiad psychologiczny, uważne słuchanie, psychoedukacja), który skutecznie wykorzystuję także w codziennej współpracy i konsultacjach z rodzicami."
+        ]
       },
       {
         "period": "12.2024–12.2025",
         "role": "Wolontariusz",
         "place": "Akademia Przyszłości",
-        "description": "Regularne spotkania z dzieckiem, komunikacja z rodzicami i wychowawcami, dokumentowanie pracy."
+        "description": [
+          "Indywidualne wsparcie rozwojowe dziecka (cotygodniowe spotkania 1:1 wzmacniające samoocenę, sprawczość i zasoby).",
+          "Stała współpraca z rodzicami i wychowawcą w celu spójnego wspierania dziecka w środowisku domowym i szkolnym.",
+          "Systematyczne monitorowanie postępów, wyznaczanie celów oraz rzetelne dokumentowanie procesu pracy."
+        ]
       }
     ]
   },
@@ -195,7 +235,7 @@
       },
       {
         "question": "Czy prowadzę konsultacje dla dorosłych?",
-        "answer": "Tak. Konsultacje psychologiczne prowadzę także dla dorosłych. Przez dwa lata (2024–2026) pracowałam z dorosłymi w Poradni Psychologicznej przy Instytucie Psychologii Uniwersytetu Wrocławskiego, pod cotygodniową superwizją. Termin można umówić telefonem lub online."
+        "answer": "Tak. Przez dwa lata (2024–2026) w ramach wolontariatu prowadziłam konsultacje psychologiczne dla dorosłych w Poradni Psychologicznej przy Instytucie Psychologii Uniwersytetu Wrocławskiego, pod cotygodniową superwizją. Widzę się w pracy z dorosłymi i dziś również ich przyjmuję. Termin można umówić telefonem lub online."
       },
       {
         "question": "Czy przyjmuję dzieci z okolic Słubic?",
